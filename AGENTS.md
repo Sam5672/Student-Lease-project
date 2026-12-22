@@ -17,7 +17,12 @@ Ask before adding a dependency or service that is not on this list.
 
 ## Commands
 
-None yet. Issue 1 creates the app. Add the install, run, lint, test and eval commands here in the same pull request that makes each one work.
+- Install: `uv sync`
+- Run: `uv run --env-file .env fastapi dev src/lease_assistant/api.py`
+- Lint and format: `uv run ruff check .` and `uv run ruff format .`
+- Test: `uv run pytest`
+
+Add the eval command here when it exists.
 
 ## Rules that must not be broken
 
