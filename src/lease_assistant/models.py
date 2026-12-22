@@ -78,4 +78,7 @@ class LeaseFields(Model):
     start_date: DateField = DateField()
     end_date: DateField = DateField()
     fees: list[Fee] = []
+    # Mandatory fees left out because their amount or quote could not be confirmed.
+    dropped_mandatory_fees: int = Field(default=0, ge=0)
+    dropped_utilities: int = Field(default=0, ge=0)
     utilities: list[Utility] = []
