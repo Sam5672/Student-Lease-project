@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+
+# Never commit lease documents. Tests generate their own PDFs.
+*.pdf
+/uploads/
